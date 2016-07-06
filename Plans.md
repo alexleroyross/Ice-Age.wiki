@@ -2,6 +2,7 @@
 -----
 - Design levels
 - Collectible
+- Menu
 
 - ~~Add licensing to source files~~
 
@@ -26,7 +27,6 @@
 -----
 Later:
 - Enemy
-- Menu
 
 -----
 Possibilities (for way down the road when everything else is done):
