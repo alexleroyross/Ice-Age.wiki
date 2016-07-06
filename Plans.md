@@ -1,7 +1,9 @@
 **General Notes:**
 -----
-- Add licensing to source files
 - Design levels
+- Collectible
+
+- ~~Add licensing to source files~~
 
 -----
 **Classes:**
@@ -23,7 +25,6 @@
 
 -----
 Later:
-- Collectible
 - Enemy
 - Menu
 
