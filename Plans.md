@@ -1,13 +1,13 @@
 **General Notes:**
 -----
 
-- Comment all the code
-- Add proper level ending (and maybe beginning)
 - Design levels
 - Menus
 
 - ~~Collectible~~
 - ~~Add licensing to source files~~
+- ~~Comment all the code~~
+- ~~Add proper level ending (and maybe beginning)~~
 
 -----
 **Classes:**
