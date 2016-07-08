@@ -3,7 +3,6 @@
 
 - Design level(s)
 - Menus
-- World Map
 - Title Screen
 
 - ~~Collectible~~
@@ -31,6 +30,7 @@
 
 -----
 Later:
+- World Map
 - Enemy
 
 -----
