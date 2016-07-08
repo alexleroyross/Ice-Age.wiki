@@ -1,8 +1,10 @@
 **General Notes:**
 -----
 
-- Design levels
+- Design level(s)
 - Menus
+- World Map
+- Title Screen
 
 - ~~Collectible~~
 - ~~Add licensing to source files~~
