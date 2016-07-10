@@ -2,9 +2,12 @@
 -----
 
 - Design level(s)
+- Informational/instructional pop-up messages
 - Menus
 - Title Screen
 
+
+- ~~Enemy~~
 - ~~Collectible~~
 - ~~Add licensing to source files~~
 - ~~Comment all the code~~
@@ -20,18 +23,20 @@
 - ~~Texture: for easier SDL_Texture manipulation~~
 - ~~Audio~~
 
-- **Scrapped (using StaticEntity instead):** ~~Block~~
-- **Scrapped (contained in Graphics):** ~~Particle~~
-- **Scrapped (contained in Graphics):** ~~Background~~
+- ~~Block (StaticEntity)~~
+- ~~Particle (within Graphics)~~
+- ~~Background (within Graphics)~~
 
 -----
 
 Later:
-- World Map
-- Enemy
+- World Map?
+- Particle?
+- Block?
+- Background?
 
 -----
 Possibilities (for way down the road when everything else is done):
 - PythonBridge (or LuaBridge)
-- Projectile
+- Projectile?
 - LevelEditor
