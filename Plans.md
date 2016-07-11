@@ -2,6 +2,8 @@
 -----
 
 - Design level(s)
+- Display score
+- Display time?
 - Informational/instructional pop-up messages
 - Menus
 - Title Screen
