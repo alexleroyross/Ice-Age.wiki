@@ -1,14 +1,13 @@
 **General Notes:**
 -----
 
-- Design level(s)
-- Display score
-- Display time?
-- Informational/instructional pop-up messages
 - Menus
 - Title Screen
-
-
+- Design more levels?
+- ~~Design level~~
+- ~~Display score~~
+- ~~Display time?~~
+- ~~Informational/instructional pop-up messages~~
 - ~~Enemy~~
 - ~~Collectible~~
 - ~~Add licensing to source files~~
@@ -24,7 +23,6 @@
 - ~~Player: Input handling (Inherits PhysicsEntity)~~
 - ~~Texture: for easier SDL_Texture manipulation~~
 - ~~Audio~~
-
 - ~~Block (StaticEntity)~~
 - ~~Particle (within Graphics)~~
 - ~~Background (within Graphics)~~
