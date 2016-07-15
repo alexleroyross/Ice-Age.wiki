@@ -1,9 +1,12 @@
 **General Notes:**
 -----
 
-- Menus
-- Title Screen
 - Design more levels?
+- Some kind of world map or way to progress through levels or something like that
+- LevelEditor?
+- Beginning/End to Game
+- ~~Menus~~
+- ~~Title Screen~~
 - ~~Design level~~
 - ~~Display score~~
 - ~~Display time?~~
@@ -30,7 +33,6 @@
 -----
 
 Later:
-- World Map?
 - Particle?
 - Block?
 - Background?
@@ -39,4 +41,3 @@ Later:
 Possibilities (for way down the road when everything else is done):
 - PythonBridge (or LuaBridge)
 - Projectile?
-- LevelEditor
