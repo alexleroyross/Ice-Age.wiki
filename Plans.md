@@ -3,7 +3,6 @@
 
 - Design more levels?
 - Some kind of world map or way to progress through levels or something like that
-- LevelEditor?
 - Beginning/End to Game
 - ~~Menus~~
 - ~~Title Screen~~
@@ -33,6 +32,7 @@
 -----
 
 Later:
+- LevelEditor?
 - Particle?
 - Block?
 - Background?
