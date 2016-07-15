@@ -2,7 +2,8 @@
 -----
 
 - Design more levels?
-- Some kind of world map or way to progress through levels or something like that
+- Some kind of final boss or something like that
+- Some kind of world map or other way to progress through levels
 - Beginning/End to Game
 - ~~Menus~~
 - ~~Title Screen~~
