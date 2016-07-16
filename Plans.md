@@ -1,10 +1,10 @@
 **General Notes:**
 -----
 
-- Design more levels?
 - Some kind of final boss or something like that
-- Some sort of world map or other way to progress through levels
-- Beginning/End to Game
+- Beginning/End to Game (credits, final screen (with final time and score and whatever), etc.)
+- ~~Design more levels?~~
+- ~~Some sort of world map or other way to progress through levels~~
 - ~~Menus~~
 - ~~Title Screen~~
 - ~~Design level~~
