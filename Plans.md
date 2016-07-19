@@ -1,8 +1,11 @@
+**Main features completed; Now it's time for the testing / bugfixing / optimization stages of development!**
+-----  
+  
 **General Notes:**
 -----
 
-- Some kind of final boss or something like that
-- Beginning/End to Game (credits, final screen (with final time and score and whatever), etc.)
+- ~~Some kind of final boss or something like that~~
+- ~~Beginning/End to Game (credits, final screen (with final time and score and whatever), etc.)~~
 - ~~Design more levels?~~
 - ~~Some sort of world map or other way to progress through levels~~
 - ~~Menus~~
