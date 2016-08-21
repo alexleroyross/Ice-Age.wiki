@@ -1,9 +1,7 @@
-**Main features completed; Now it's time for the testing / bugfixing / optimization stages of development!**
------  
-  
 **General Notes:**
 -----
-
+- Modify features to be more perfected and reflect what I envision for the finished game
+- LevelEditor?
 - ~~Some kind of final boss or something like that~~
 - ~~Beginning/End to Game (credits, final screen (with final time and score and whatever), etc.)~~
 - ~~Design more levels?~~
@@ -36,7 +34,6 @@
 -----
 
 Later:
-- LevelEditor?
 - Particle?
 - Block?
 - Background?
