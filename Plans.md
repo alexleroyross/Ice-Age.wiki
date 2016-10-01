@@ -4,8 +4,8 @@
      - Add new kinds of enemies that aren't totally random
      - Design more levels
      - Rework collectibles/upgrades
-- Make .cfg file to save settings
 - LevelEditor?
+- ~~Make .cfg file to save settings~~
 - ~~Some kind of final boss or something like that~~
 - ~~Beginning/End to Game (credits, final screen (with final time and score and whatever), etc.)~~
 - ~~Design more levels?~~
