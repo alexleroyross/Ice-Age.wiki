@@ -5,11 +5,13 @@
      - Bluer colors do less damage, redder colors do more damage
      - Bluer enemies are more common in earlier levels, redder are more common in later levels
           - Maybe allow for a very small chance for redder enemies in early game/bluer enemies in late game (or maybe this is unfair)?
+- Add more bosses
 - Rework collectibles/upgrades
      - Only have collectibles in level to increase score, then use score after level to unlock/purchase upgrades
           - After unlocking upgrade, have to revisit a level and find it there?  Or maybe just instantly unlock it when purchased instead?
      - Or maybe have upgrades that can be collected within levels (and are removed upon exiting the level) that can also be unlocked permanently with points so that you don't have to go and find them every time you need them in a level?
 - Design more levels
+- Add hubworld or something
 - Rework background objects
      - Allow level-specific behavior
      - Allow animations?
