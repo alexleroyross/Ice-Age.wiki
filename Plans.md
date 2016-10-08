@@ -17,7 +17,7 @@
      - Allow animations?
 - Rework particle engine
 - Update menus
-     - Add backgrounds so that text can be read in any situation
+     - ~~Add backgrounds so that text can be read in any situation~~
      - Add button mapping
 - LevelEditor?
 - ~~Make .cfg file to save settings~~
@@ -56,8 +56,5 @@ Later:
 - Particle?
 - Block?
 - Background?
-
------
-Possibilities (for way down the road when everything else is done):
-- PythonBridge (or LuaBridge)
+- PythonBridge or LuaBridge?
 - Projectile?
