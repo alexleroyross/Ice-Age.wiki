@@ -2,8 +2,15 @@
 -----
 - Modify features to be more perfected and reflect what I envision for the finished game
      - Add new kinds of enemies that aren't totally random
-     - Design more levels
+          - Enemies have random color; color determines their power (aka damage when hitting player)
+          - Bluer colors do less damage, redder colors do more damage
+          - Bluer enemies are more common in earlier levels, redder are more common in later levels
+               - Maybe allow for a very small chance for redder enemies in early game/bluer enemies in late game (or maybe this is unfair)?
      - Rework collectibles/upgrades
+          - Only have collectibles in level to increase score, then use score after level to unlock/purchase upgrades
+               - After unlocking upgrade, have to revisit a level and find it there?  Or maybe just instantly unlock it when purchased instead?
+          - Or maybe have upgrades that can be collected within levels (and are removed upon exiting the level) that can also be unlocked permanently with points so that you don't have to go and find them every time you need them in a level?
+     - Design more levels
 - LevelEditor?
 - ~~Make .cfg file to save settings~~
 - ~~Some kind of final boss or something like that~~
