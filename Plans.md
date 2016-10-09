@@ -1,10 +1,10 @@
 **General Notes:**
 -----
 - Add new kinds of enemies that aren't totally random
-     - Enemies have random color; color determines their power (aka damage when hitting player)
-     - Bluer colors do less damage, redder colors do more damage
-     - Bluer enemies are more common in earlier levels, redder are more common in later levels
-          - Maybe allow for a very small chance for redder enemies in early game/bluer enemies in late game (or maybe this is unfair)?
+     - ~~Enemies have random color; color determines their power (aka damage when hitting player)~~
+     - ~~Bluer colors do less damage, redder colors do more damage~~
+     - ~~Bluer enemies are more common in earlier levels, redder are more common in later levels~~
+          - ~~Maybe allow for a very small chance for redder enemies in early game/bluer enemies in late game (or maybe this is unfair)?~~
 - Add more bosses
 - Rework collectibles/upgrades
      - Only have collectibles in level to increase score, then use score after level to unlock/purchase upgrades
@@ -20,6 +20,10 @@
      - ~~Add backgrounds so that text can be read in any situation~~
      - Add button mapping
 - LevelEditor?
+- Make data.cfg or something, where all savegame data is stored
+     - Game progression
+     - Score
+     - etc
 - ~~Make .cfg file to save settings~~
 - ~~Some kind of final boss or something like that~~
 - ~~Beginning/End to Game (credits, final screen (with final time and score and whatever), etc.)~~
